@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imran Wasil | Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Imran Wasil, fourth-year Mechanical Engineering student at Toronto Metropolitan University.">
+  <meta name="claude:search" content="A one-page personal portfolio website for a mechanical engineering student, with an about section, skills, two Arduino project cards with photos, a work and education timeline and a contact button. Dark header with amber accents on a light page. Also called a resume site or GitHub Pages portfolio.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <span class="logo">IW</span>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero-text">
+      <p class="eyebrow">Mechanical Engineering &middot; Toronto Metropolitan University</p>
+      <h1>Imran Wasil</h1>
+      <p class="lead">Fourth-year Mechanical Engineering student who likes hands-on problem solving: designing parts, wiring circuits and finding out why something isn't working.</p>
+      <div class="badges">
+        <span>CSWA, SolidWorks</span>
+        <span>TSSA G3 Gas Technician</span>
+        <span>Arduino &amp; C/C++</span>
+      </div>
+      <a class="button" href="#projects">See my projects</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I'm studying Mechanical Engineering at Toronto Metropolitan University, with interests in mechanical design, manufacturing, energy engineering, and gas and HVAC systems.</p>
+          <p>I earned my TSSA G3 Gas Technician license at George Brown College and I'm CSWA certified in SolidWorks, which I use in my own design projects. In summer 2026 I worked at the TTC alongside technicians on transit vehicle maintenance.</p>
+          <p>Since 2019 I've worked at Country Style, now as Assistant Manager and Baker, where I train new staff and troubleshoot kitchen equipment.</p>
+          <p>I'm looking for an internship in mechanical systems, gas and HVAC, energy or manufacturing where I can get hands-on and keep learning.</p>
+          <p class="muted">Outside engineering: travelling, history, Brazilian Jiu-Jitsu, soccer, baseball and skiing.</p>
+        </div>
+        <div class="card skills">
+          <h3>Skills</h3>
+          <ul>
+            <li>SolidWorks (CSWA certified)</li>
+            <li>Arduino and C/C++ programming</li>
+            <li>Circuit design and sensor integration</li>
+            <li>Data logging and test setups</li>
+            <li>Gas piping assembly and pressure testing</li>
+            <li>Preventive maintenance and shop safety</li>
+            <li>Training and leading a team</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <img src="images/joystick-car.jpg" alt="Arduino car on a cardboard chassis with an ultrasonic sensor at the front and a joystick beside it" loading="lazy">
+        <div class="project-body">
+          <p class="meta">Aug 2025 &middot; Arduino / Programming</p>
+          <h3>Joystick-Controlled Arduino Car</h3>
+          <p>A small car driven with a joystick that brakes by itself when an ultrasonic sensor sees an obstacle ahead.</p>
+          <ul>
+            <li>Designed the circuit and assembled the chassis, motors and sensors</li>
+            <li>Wrote the control and collision-avoidance code in C/C++</li>
+            <li>Tested it in different conditions and kept refining it until it ran reliably</li>
+          </ul>
+          <p class="tags"><span>Arduino</span><span>C/C++</span><span>Ultrasonic sensor</span><span>Motor control</span></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="images/dc-motor-test.jpg" alt="DC gear motor with an ADXL345 accelerometer, a battery pack, a breadboard and an Arduino on a test board" loading="lazy">
+        <div class="project-body">
+          <p class="meta">Feb 2026 &middot; Arduino / Testing</p>
+          <h3>Instrumented DC Motor Test Setup</h3>
+          <p>A test rig that measures a DC motor's vibration and temperature while it runs, so its behaviour can be compared at different supply voltages.</p>
+          <ul>
+            <li>ADXL345 accelerometer and a thermistor collect live data</li>
+            <li>Arduino logs the readings over serial</li>
+            <li>Motor runs on its own power supply to cut down electrical noise</li>
+            <li>Ran controlled tests at several voltages to see how the motor responded</li>
+          </ul>
+          <p class="tags"><span>Arduino</span><span>ADXL345</span><span>Thermistor</span><span>Data logging</span></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience and education</h2>
+      <div class="timeline">
+        <div class="entry">
+          <p class="meta">May 2026 &ndash; Sept 2026</p>
+          <h3>Maintenance Operations Student, Toronto Transit Commission</h3>
+          <p>Helped technicians with transit vehicle maintenance: preparing tools, parts and work areas for repairs and inspections, and keeping the shop clean, safe and organized. Learned preventive maintenance and day-to-day shop operations first-hand.</p>
+        </div>
+        <div class="entry">
+          <p class="meta">Sept 2023 &ndash; Present</p>
+          <h3>B.Eng. Mechanical Engineering, Toronto Metropolitan University</h3>
+          <p>Fourth-year student. CSWA certified in SolidWorks.</p>
+        </div>
+        <div class="entry">
+          <p class="meta">March 2026 &ndash; Aug 2026</p>
+          <h3>HVAC and Gas Systems, George Brown College</h3>
+          <p>Earned the TSSA G3 Gas Technician license. Hands-on training in gas piping assembly, pressure and meter testing, and electrical circuits, with coursework in gas appliances, venting, combustion and codes.</p>
+        </div>
+        <div class="entry">
+          <p class="meta">Sept 2019 &ndash; Present</p>
+          <h3>Assistant Manager and Baker, Country Style</h3>
+          <p>Train new employees in food and workplace safety, and troubleshoot and set up kitchen equipment.</p>
+        </div>
+        <div class="entry">
+          <p class="meta">2022 &ndash; 2025</p>
+          <h3>Sales Associate and Display Support, King Carpet and Area Rugs</h3>
+          <p>Handled high-value sales accurately, set up safe product displays and built repeat customer relationships.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Get in touch</h2>
+      <p>I'm looking for a summer 2027 internship in mechanical systems, gas and HVAC, energy or manufacturing.</p>
+      <a class="button" href="mailto:wasil.imran05@gmail.com">Email me</a>
+      <a class="button ghost" href="https://github.com/Imrannn11">My GitHub</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Imran Wasil</p>
+  </footer>
+</body>
+</html>
